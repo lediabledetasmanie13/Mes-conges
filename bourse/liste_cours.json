@@ -1,238 +1,238 @@
 {
- "maj": "2026-11-30T13:58:08+00:00",
+ "maj": "2026-11-30T14:59:07+00:00",
  "cours": [
   {
    "nom": "Indice CAC 40",
    "symbole": "^FCHI",
-   "prix": 8174.83,
+   "prix": 8175.9,
    "veille": 8156.08984375,
    "devise": "EUR",
-   "heure": 1796046150,
+   "heure": 1796049810,
    "ok": true
   },
   {
    "nom": "Accor",
    "symbole": "AC.PA",
-   "prix": 49.07,
+   "prix": 49.06,
    "veille": 48.689998626708984,
    "devise": "EUR",
-   "heure": 1796046152,
+   "heure": 1796049779,
    "ok": true
   },
   {
    "nom": "Air Liquide",
    "symbole": "AI.PA",
-   "prix": 192.1,
+   "prix": 192.48,
    "veille": 191.9600067138672,
    "devise": "EUR",
-   "heure": 1796046127,
+   "heure": 1796049818,
    "ok": true
   },
   {
    "nom": "Airbus",
    "symbole": "AIR.PA",
-   "prix": 194.64,
+   "prix": 194.7,
    "veille": 195.72000122070312,
    "devise": "EUR",
-   "heure": 1796046152,
+   "heure": 1796049818,
    "ok": true
   },
   {
    "nom": "ArcelorMittal",
    "symbole": "MT.AS",
-   "prix": 55.1,
+   "prix": 55.16,
    "veille": 54.459999084472656,
    "devise": "EUR",
-   "heure": 1796046138,
+   "heure": 1796049798,
    "ok": true
   },
   {
    "nom": "Axa",
    "symbole": "CS.PA",
-   "prix": 46.01,
+   "prix": 46.02,
    "veille": 45.86000061035156,
    "devise": "EUR",
-   "heure": 1796046133,
+   "heure": 1796049812,
    "ok": true
   },
   {
    "nom": "BNP Paribas",
    "symbole": "BNP.PA",
-   "prix": 91.78,
+   "prix": 91.96,
    "veille": 91.91999816894531,
    "devise": "EUR",
-   "heure": 1796046152,
+   "heure": 1796049820,
    "ok": true
   },
   {
    "nom": "Bouygues",
    "symbole": "EN.PA",
-   "prix": 43.26,
+   "prix": 43.32,
    "veille": 43.130001068115234,
    "devise": "EUR",
-   "heure": 1796045893,
+   "heure": 1796049759,
    "ok": true
   },
   {
    "nom": "Bureau Veritas",
    "symbole": "BVI.PA",
-   "prix": 32.03,
+   "prix": 31.77,
    "veille": 32.02000045776367,
    "devise": "EUR",
-   "heure": 1796046114,
+   "heure": 1796049814,
    "ok": true
   },
   {
    "nom": "Capgemini",
    "symbole": "CAP.PA",
-   "prix": 120.65,
+   "prix": 120.15,
    "veille": 121.75,
    "devise": "EUR",
-   "heure": 1796046081,
+   "heure": 1796049814,
    "ok": true
   },
   {
    "nom": "Carrefour",
    "symbole": "CA.PA",
-   "prix": 13.815,
+   "prix": 13.79,
    "veille": 13.84000015258789,
    "devise": "EUR",
-   "heure": 1796046161,
+   "heure": 1796049746,
    "ok": true
   },
   {
    "nom": "Crédit Agricole",
    "symbole": "ACA.PA",
-   "prix": 15.525,
+   "prix": 15.55,
    "veille": 15.619999885559082,
    "devise": "EUR",
-   "heure": 1796046120,
+   "heure": 1796049823,
    "ok": true
   },
   {
    "nom": "Danone",
    "symbole": "BN.PA",
-   "prix": 68.66,
+   "prix": 68.52,
    "veille": 68.77999877929688,
    "devise": "EUR",
-   "heure": 1796046141,
+   "heure": 1796049818,
    "ok": true
   },
   {
    "nom": "Dassault Systèmes",
    "symbole": "DSY.PA",
-   "prix": 22.66,
+   "prix": 22.51,
    "veille": 22.649999618530273,
    "devise": "EUR",
-   "heure": 1796046166,
+   "heure": 1796049819,
    "ok": true
   },
   {
    "nom": "Eiffage",
    "symbole": "FGR.PA",
-   "prix": 108.5,
+   "prix": 108.75,
    "veille": 108.75,
    "devise": "EUR",
-   "heure": 1796046155,
+   "heure": 1796049659,
    "ok": true
   },
   {
    "nom": "Engie",
    "symbole": "ENGI.PA",
-   "prix": 25.33,
+   "prix": 25.38,
    "veille": 25.020000457763672,
    "devise": "EUR",
-   "heure": 1796046094,
+   "heure": 1796049822,
    "ok": true
   },
   {
    "nom": "EssilorLuxottica",
    "symbole": "EL.PA",
-   "prix": 170.7,
+   "prix": 170.2,
    "veille": 173.10000610351562,
    "devise": "EUR",
-   "heure": 1796046163,
+   "heure": 1796049819,
    "ok": true
   },
   {
    "nom": "Eurofins Scientific",
    "symbole": "ERF.PA",
-   "prix": 86.08,
+   "prix": 86.12,
    "veille": 85.95999908447266,
    "devise": "EUR",
-   "heure": 1796046057,
+   "heure": 1796049829,
    "ok": true
   },
   {
    "nom": "Euronext",
    "symbole": "ENX.PA",
-   "prix": 173.9,
+   "prix": 174.2,
    "veille": 171.89999389648438,
    "devise": "EUR",
-   "heure": 1796046155,
+   "heure": 1796049822,
    "ok": true
   },
   {
    "nom": "Hermès",
    "symbole": "RMS.PA",
-   "prix": 1258.0,
+   "prix": 1259.0,
    "veille": 1283.5,
    "devise": "EUR",
-   "heure": 1796046157,
+   "heure": 1796049814,
    "ok": true
   },
   {
    "nom": "Kering",
    "symbole": "KER.PA",
-   "prix": 173.78,
+   "prix": 173.62,
    "veille": 178.89999389648438,
    "devise": "EUR",
-   "heure": 1796046152,
+   "heure": 1796049829,
    "ok": true
   },
   {
    "nom": "L'Oréal",
    "symbole": "OR.PA",
-   "prix": 446.8,
+   "prix": 447.35,
    "veille": 443.79998779296875,
    "devise": "EUR",
-   "heure": 1796046169,
+   "heure": 1796049826,
    "ok": true
   },
   {
    "nom": "Legrand",
    "symbole": "LR.PA",
-   "prix": 126.2,
+   "prix": 127.0,
    "veille": 124.5,
    "devise": "EUR",
-   "heure": 1796046166,
+   "heure": 1796049829,
    "ok": true
   },
   {
    "nom": "LVMH",
    "symbole": "MC.PA",
-   "prix": 396.65,
+   "prix": 397.45,
    "veille": 400.95001220703125,
    "devise": "EUR",
-   "heure": 1796046160,
+   "heure": 1796049831,
    "ok": true
   },
   {
    "nom": "Michelin",
    "symbole": "ML.PA",
-   "prix": 31.17,
+   "prix": 31.14,
    "veille": 31.190000534057617,
    "devise": "EUR",
-   "heure": 1796046090,
+   "heure": 1796049783,
    "ok": true
   },
   {
    "nom": "Orange",
    "symbole": "ORA.PA",
-   "prix": 15.475,
+   "prix": 15.46,
    "veille": 15.4350004196167,
    "devise": "EUR",
-   "heure": 1796046159,
+   "heure": 1796049787,
    "ok": true
   },
   {
@@ -241,133 +241,133 @@
    "prix": 68.96,
    "veille": 69.73999786376953,
    "devise": "EUR",
-   "heure": 1796046141,
+   "heure": 1796049822,
    "ok": true
   },
   {
    "nom": "Publicis",
    "symbole": "PUB.PA",
-   "prix": 101.9,
+   "prix": 101.55,
    "veille": 102.6500015258789,
    "devise": "EUR",
-   "heure": 1796046132,
+   "heure": 1796049827,
    "ok": true
   },
   {
    "nom": "Renault",
    "symbole": "RNO.PA",
-   "prix": 29.43,
+   "prix": 29.23,
    "veille": 29.299999237060547,
    "devise": "EUR",
-   "heure": 1796046135,
+   "heure": 1796049805,
    "ok": true
   },
   {
    "nom": "Safran",
    "symbole": "SAF.PA",
-   "prix": 302.8,
+   "prix": 303.1,
    "veille": 305.1000061035156,
    "devise": "EUR",
-   "heure": 1796046152,
+   "heure": 1796049836,
    "ok": true
   },
   {
    "nom": "Saint-Gobain",
    "symbole": "SGO.PA",
-   "prix": 74.28,
+   "prix": 74.2,
    "veille": 74.54000091552734,
    "devise": "EUR",
-   "heure": 1796046152,
+   "heure": 1796049836,
    "ok": true
   },
   {
    "nom": "Sanofi",
    "symbole": "SAN.PA",
-   "prix": 99.69,
+   "prix": 98.89,
    "veille": 97.6500015258789,
    "devise": "EUR",
-   "heure": 1796046167,
+   "heure": 1796049836,
    "ok": true
   },
   {
    "nom": "Schneider Electric",
    "symbole": "SU.PA",
-   "prix": 224.3,
+   "prix": 225.5,
    "veille": 220.1999969482422,
    "devise": "EUR",
-   "heure": 1796046166,
+   "heure": 1796049836,
    "ok": true
   },
   {
    "nom": "Société Générale",
    "symbole": "GLE.PA",
-   "prix": 64.7,
+   "prix": 64.81,
    "veille": 64.37000274658203,
    "devise": "EUR",
-   "heure": 1796046175,
+   "heure": 1796049817,
    "ok": true
   },
   {
    "nom": "Stellantis",
    "symbole": "STLAP.PA",
-   "prix": 3.553,
+   "prix": 3.503,
    "veille": 3.5799999237060547,
    "devise": "EUR",
-   "heure": 1796046008,
+   "heure": 1796049836,
    "ok": true
   },
   {
    "nom": "STMicroelectronics",
    "symbole": "STMPA.PA",
-   "prix": 38.08,
+   "prix": 38.205,
    "veille": 37.150001525878906,
    "devise": "EUR",
-   "heure": 1796046179,
+   "heure": 1796049828,
    "ok": true
   },
   {
    "nom": "Thales",
    "symbole": "HO.PA",
-   "prix": 237.8,
+   "prix": 238.9,
    "veille": 239.1999969482422,
    "devise": "EUR",
-   "heure": 1796046152,
+   "heure": 1796049803,
    "ok": true
   },
   {
    "nom": "TotalEnergies",
    "symbole": "TTE.PA",
-   "prix": 79.19,
+   "prix": 79.2,
    "veille": 78.55999755859375,
    "devise": "EUR",
-   "heure": 1796046179,
+   "heure": 1796049837,
    "ok": true
   },
   {
    "nom": "Unibail-Rodamco-Westfield",
    "symbole": "URW.PA",
-   "prix": 92.8,
+   "prix": 92.74,
    "veille": 93.18000030517578,
    "devise": "EUR",
-   "heure": 1796045866,
+   "heure": 1796049826,
    "ok": true
   },
   {
    "nom": "Veolia",
    "symbole": "VIE.PA",
-   "prix": 35.3,
+   "prix": 35.29,
    "veille": 34.97999954223633,
    "devise": "EUR",
-   "heure": 1796046173,
+   "heure": 1796049837,
    "ok": true
   },
   {
    "nom": "Vinci",
    "symbole": "DG.PA",
-   "prix": 115.75,
+   "prix": 115.85,
    "veille": 115.4000015258789,
    "devise": "EUR",
-   "heure": 1796046120,
+   "heure": 1796049787,
    "ok": true
   },
   {
@@ -376,16 +376,16 @@
    "prix": 20.25,
    "veille": 20.600000381469727,
    "devise": "EUR",
-   "heure": 1796046158,
+   "heure": 1796049665,
    "ok": true
   },
   {
    "nom": "Vivendi",
    "symbole": "VIV.PA",
-   "prix": 1.576,
+   "prix": 1.575,
    "veille": 1.5880000591278076,
    "devise": "EUR",
-   "heure": 1796046053,
+   "heure": 1796049784,
    "ok": true
   },
   {
@@ -396,19 +396,19 @@
   {
    "nom": "Havas",
    "symbole": "HAVAS.AS",
-   "prix": 17.75,
+   "prix": 17.7,
    "veille": 18.049999237060547,
    "devise": "EUR",
-   "heure": 1796044616,
+   "heure": 1796049245,
    "ok": true
   },
   {
    "nom": "Louis Hachette Group",
    "symbole": "ALHG.PA",
-   "prix": 1.794,
+   "prix": 1.793,
    "veille": 1.8229999542236328,
    "devise": "EUR",
-   "heure": 1796045668,
+   "heure": 1796049827,
    "ok": true
   }
  ]
