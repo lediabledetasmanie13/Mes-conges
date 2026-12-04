@@ -1,14 +1,14 @@
 {
- "maj": "2026-12-04T15:46:00+00:00",
+ "maj": "2026-12-04T22:57:44+00:00",
  "cours": [
   {
    "nom": "CAC 40",
    "symbole": "^FCHI",
    "couleur": "#FFFFFF",
-   "prix": 8373.31,
+   "prix": 8347.4,
    "veille": 8365.58984375,
    "devise": "EUR",
-   "heure": 1796398245,
+   "heure": 1796403902,
    "historique": [
     8205.37,
     8139.0,
@@ -31,7 +31,7 @@
     8217.69,
     8359.09,
     8365.59,
-    8373.31
+    8347.4
    ],
    "ok": true
   },
@@ -39,10 +39,10 @@
    "nom": "VINCI",
    "symbole": "DG.PA",
    "couleur": "#FF8040",
-   "prix": 118.5,
+   "prix": 117.75,
    "veille": 118.05000305175781,
    "devise": "EUR",
-   "heure": 1796398252,
+   "heure": 1796402280,
    "historique": [
     112.95,
     111.6,
@@ -65,7 +65,7 @@
     117.05,
     120.7,
     118.05,
-    118.5
+    117.75
    ],
    "ok": true
   },
@@ -73,10 +73,10 @@
    "nom": "VIVENDI",
    "symbole": "VIV.PA",
    "couleur": "#F04848",
-   "prix": 1.609,
+   "prix": 1.611,
    "veille": 1.6200000047683716,
    "devise": "EUR",
-   "heure": 1796397376,
+   "heure": 1796402109,
    "historique": [
     1.73,
     1.68,
@@ -107,10 +107,10 @@
    "nom": "KAUFMAN ET BROAD",
    "symbole": "KOF.PA",
    "couleur": "#FF0080",
-   "prix": 21.15,
+   "prix": 20.85,
    "veille": 20.75,
    "devise": "EUR",
-   "heure": 1796398085,
+   "heure": 1796402135,
    "historique": [
     20.35,
     20.35,
@@ -133,7 +133,7 @@
     19.96,
     20.6,
     20.75,
-    21.15
+    20.85
    ],
    "ok": true
   },
@@ -141,10 +141,10 @@
    "nom": "PUBLICIS",
    "symbole": "PUB.PA",
    "couleur": "#C0C0C0",
-   "prix": 105.45,
+   "prix": 105.65,
    "veille": 103.55000305175781,
    "devise": "EUR",
-   "heure": 1796398221,
+   "heure": 1796402125,
    "historique": [
     104.9,
     102.95,
@@ -167,7 +167,7 @@
     101.85,
     104.3,
     103.55,
-    105.45
+    105.65
    ],
    "ok": true
   }
